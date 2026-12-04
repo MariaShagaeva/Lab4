@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Список для чтения — Практическая работа 4</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="container">
+    <h1>Список для чтения</h1>
+
+    <!-- Блок для вывода предупреждений об ошибках хранилища -->
+    <div id="warning-box" class="warning hidden" role="alert"></div>
+
+    <!-- Форма добавления новой книги -->
+    <form id="book-form" class="add-form" novalidate>
+      <input
+        type="text"
+        id="book-input"
+        placeholder="Введите название книги или статьи..."
+        autocomplete="off"
+      />
+      <button type="submit">Добавить</button>
+    </form>
+
+    <!-- Панель фильтров -->
+    <div class="filters" id="filter-buttons">
+      <button type="button" class="filter-btn active" data-filter="all">Все</button>
+      <button type="button" class="filter-btn" data-filter="unread">К прочтению</button>
+      <button type="button" class="filter-btn" data-filter="read">Прочитано</button>
+    </div>
+
+    <!-- Сообщение, если в выбранном фильтре нет записей -->
+    <p id="empty-message" class="empty-message hidden"></p>
+
+    <!-- Список записей -->
+    <ul id="book-list" class="book-list"></ul>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
